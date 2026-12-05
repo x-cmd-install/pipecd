@@ -14,7 +14,7 @@ x install pipecd
 
 ## Code insight
 
-Total: **716,824** lines of code across **6838** files in the top 5 languages.
+Total: **716,866** lines of code across **6838** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `pkg/app/pipedv1/plugin/kubernetes_multicluster/v0.1.0` (2026-09-09)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,376 · **Forks**: 408 · **Open issues**: 1,640 · **Contributors**: 184
+- **Stars**: 1,375 · **Forks**: 410 · **Open issues**: 1,642 · **Contributors**: 186
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 5212 · **Open PRs**: 93 · **Closed issues**: 1465 · **Open issues**: 175 · **Commits**: 5560
+- **Releases**: 217 · **Merged PRs**: 5214 · **Open PRs**: 95 · **Closed issues**: 1467 · **Open issues**: 175 · **Commits**: 5562
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 34 | 41 | 8 | 33 | 0 |
-| last60d | 2026-10-05 | 0 | 98 | 68 | 22 | 47 | 0 |
-| 90d | 2026-09-05 | 1 | 173 | 78 | 32 | 53 | 0 |
-| last180d | 2026-06-07 | 5 | 420 | 91 | 66 | 87 | 0 |
-| 360d | 2025-12-09 | 6 | 640 | 93 | 152 | 117 | 0 |
-| last720d | 2024-12-14 | 51 | 1391 | 93 | 230 | 129 | 1375 |
+| 30d | 2026-11-05 | 0 | 35 | 41 | 9 | 34 | 43 |
+| last60d | 2026-10-06 | 0 | 100 | 67 | 24 | 47 | 126 |
+| 90d | 2026-09-06 | 1 | 173 | 78 | 34 | 53 | 197 |
+| last180d | 2026-06-08 | 5 | 422 | 93 | 68 | 86 | 463 |
+| 360d | 2025-12-10 | 6 | 642 | 95 | 154 | 117 | 644 |
+| last720d | 2024-12-15 | 51 | 1393 | 95 | 232 | 129 | 1377 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for pipecd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:36:40Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:21:09Z._
