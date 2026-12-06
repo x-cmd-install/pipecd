@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,375 · **Forks**: 410 · **Open issues**: 1,642 · **Contributors**: 186
+- **Stars**: 1,375 · **Forks**: 411 · **Open issues**: 1,648 · **Contributors**: 186
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 5214 · **Open PRs**: 95 · **Closed issues**: 1467 · **Open issues**: 175 · **Commits**: 5562
+- **Releases**: 217 · **Merged PRs**: 5214 · **Open PRs**: 102 · **Closed issues**: 1467 · **Open issues**: 181 · **Commits**: 5562
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 35 | 41 | 9 | 34 | 43 |
-| last60d | 2026-10-06 | 0 | 100 | 67 | 24 | 47 | 126 |
-| 90d | 2026-09-06 | 1 | 173 | 78 | 34 | 53 | 197 |
-| last180d | 2026-06-08 | 5 | 422 | 93 | 68 | 86 | 463 |
-| 360d | 2025-12-10 | 6 | 642 | 95 | 154 | 117 | 644 |
-| last720d | 2024-12-15 | 51 | 1393 | 95 | 232 | 129 | 1377 |
+| 30d | 2026-11-06 | 0 | 33 | 47 | 8 | 40 | 43 |
+| last60d | 2026-10-07 | 0 | 99 | 74 | 23 | 53 | 126 |
+| 90d | 2026-09-07 | 1 | 172 | 85 | 34 | 59 | 197 |
+| last180d | 2026-06-09 | 5 | 422 | 100 | 68 | 92 | 463 |
+| 360d | 2025-12-11 | 6 | 641 | 102 | 154 | 123 | 644 |
+| last720d | 2024-12-16 | 51 | 1388 | 102 | 231 | 135 | 1377 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for pipecd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:21:09Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:56:23Z._
