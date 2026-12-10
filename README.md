@@ -14,14 +14,14 @@ x install pipecd
 
 ## Code insight
 
-Total: **717,102** lines of code across **6840** files in the top 5 languages.
+Total: **717,497** lines of code across **6841** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 242,445 | 32,521 | 34,980 | 1074 |
+| Go | 242,847 | 32,545 | 35,028 | 1075 |
 | JavaScript | 150,890 | 24,540 | 17,308 | 1772 |
-| Json | 90,804 | 0 | 0 | 44 |
-| Yaml | 71,060 | 1,006 | 455 | 689 |
+| Json | 90,803 | 0 | 0 | 44 |
+| Yaml | 71,052 | 1,002 | 455 | 689 |
 | Svg | 41,178 | 37 | 0 | 3261 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `pkg/app/pipedv1/plugin/kubernetes_multicluster/v0.1.0` (2026-09-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,380 · **Forks**: 413 · **Open issues**: 1,661 · **Contributors**: 186
+- **Stars**: 1,380 · **Forks**: 415 · **Open issues**: 1,663 · **Contributors**: 188
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 5216 · **Open PRs**: 111 · **Closed issues**: 1467 · **Open issues**: 194 · **Commits**: 5564
+- **Releases**: 217 · **Merged PRs**: 5228 · **Open PRs**: 104 · **Closed issues**: 1471 · **Open issues**: 192 · **Commits**: 5576
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 32 | 54 | 7 | 47 | 41 |
-| last60d | 2026-10-10 | 0 | 90 | 83 | 22 | 66 | 94 |
-| 90d | 2026-09-10 | 0 | 152 | 93 | 33 | 71 | 186 |
-| last180d | 2026-06-12 | 5 | 422 | 109 | 67 | 105 | 465 |
-| 360d | 2025-12-14 | 6 | 643 | 111 | 154 | 136 | 645 |
-| last720d | 2024-12-19 | 51 | 1382 | 111 | 229 | 148 | 1367 |
+| 30d | 2026-11-10 | 0 | 42 | 49 | 10 | 45 | 0 |
+| last60d | 2026-10-11 | 0 | 101 | 77 | 25 | 65 | 0 |
+| 90d | 2026-09-11 | 0 | 163 | 87 | 36 | 70 | 0 |
+| last180d | 2026-06-13 | 5 | 433 | 102 | 71 | 103 | 0 |
+| 360d | 2025-12-15 | 6 | 654 | 104 | 158 | 134 | 0 |
+| last720d | 2024-12-20 | 51 | 1393 | 104 | 232 | 146 | 1379 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for pipecd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:01:25Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:27:01Z._
