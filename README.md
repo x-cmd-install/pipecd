@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `pkg/app/pipedv1/plugin/kubernetes_multicluster/v0.1.0` (2026-09-09)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,381 · **Forks**: 415 · **Open issues**: 1,660 · **Contributors**: 188
+- **Stars**: 1,382 · **Forks**: 415 · **Open issues**: 1,662 · **Contributors**: 188
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 5228 · **Open PRs**: 101 · **Closed issues**: 1471 · **Open issues**: 189 · **Commits**: 5576
+- **Releases**: 217 · **Merged PRs**: 5229 · **Open PRs**: 101 · **Closed issues**: 1471 · **Open issues**: 191 · **Commits**: 5577
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 40 | 49 | 10 | 43 | 0 |
-| last60d | 2026-10-12 | 0 | 100 | 75 | 25 | 62 | 0 |
-| 90d | 2026-09-12 | 0 | 163 | 86 | 36 | 66 | 0 |
-| last180d | 2026-06-14 | 5 | 433 | 99 | 71 | 100 | 0 |
-| 360d | 2025-12-16 | 6 | 654 | 101 | 158 | 131 | 0 |
-| last720d | 2024-12-21 | 51 | 1393 | 101 | 232 | 143 | 1376 |
+| 30d | 2026-11-12 | 0 | 41 | 47 | 10 | 41 | 54 |
+| last60d | 2026-10-13 | 0 | 100 | 75 | 25 | 64 | 107 |
+| 90d | 2026-09-13 | 0 | 164 | 86 | 36 | 68 | 199 |
+| last180d | 2026-06-15 | 5 | 434 | 99 | 71 | 102 | 478 |
+| 360d | 2025-12-17 | 6 | 655 | 101 | 158 | 133 | 658 |
+| last720d | 2024-12-22 | 51 | 1394 | 101 | 232 | 145 | 1377 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for pipecd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:40:20Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:10:14Z._
