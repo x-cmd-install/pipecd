@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 5247 · **Open PRs**: 119 · **Closed issues**: 1481 · **Open issues**: 190 · **Commits**: 5595
+- **Releases**: 217 · **Merged PRs**: 5247 · **Open PRs**: 122 · **Closed issues**: 1481 · **Open issues**: 190 · **Commits**: 5595
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 46 | 66 | 14 | 37 | 58 |
-| last60d | 2026-10-18 | 0 | 107 | 97 | 29 | 68 | 120 |
-| 90d | 2026-09-18 | 0 | 172 | 105 | 42 | 70 | 213 |
-| last180d | 2026-06-20 | 5 | 450 | 118 | 77 | 103 | 494 |
-| 360d | 2025-12-22 | 6 | 670 | 119 | 166 | 132 | 671 |
-| last720d | 2024-12-27 | 51 | 1388 | 119 | 241 | 144 | 1382 |
+| 30d | 2026-11-18 | 0 | 46 | 68 | 14 | 36 | 58 |
+| last60d | 2026-10-19 | 0 | 106 | 96 | 29 | 66 | 120 |
+| 90d | 2026-09-19 | 0 | 171 | 108 | 40 | 70 | 213 |
+| last180d | 2026-06-21 | 5 | 445 | 121 | 77 | 103 | 494 |
+| 360d | 2025-12-23 | 6 | 667 | 122 | 166 | 132 | 671 |
+| last720d | 2024-12-28 | 51 | 1388 | 122 | 241 | 144 | 1375 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for pipecd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:29:51Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:42:35Z._
