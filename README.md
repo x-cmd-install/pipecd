@@ -20,7 +20,7 @@ Total: **718,736** lines of code across **6847** files in the top 5 languages.
 |----------|-----:|---------:|-------:|------:|
 | Go | 243,940 | 32,597 | 35,090 | 1079 |
 | JavaScript | 150,890 | 24,540 | 17,308 | 1772 |
-| Json | 90,802 | 0 | 0 | 44 |
+| Json | 90,803 | 0 | 0 | 44 |
 | Yaml | 71,078 | 1,005 | 457 | 691 |
 | Svg | 41,178 | 37 | 0 | 3261 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `pkg/app/pipedv1/plugin/kubernetes_multicluster/v0.1.0` (2026-09-09)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,385 · **Forks**: 418 · **Open issues**: 1,671 · **Contributors**: 190
+- **Stars**: 1,385 · **Forks**: 419 · **Open issues**: 1,675 · **Contributors**: 190
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 5247 · **Open PRs**: 122 · **Closed issues**: 1481 · **Open issues**: 190 · **Commits**: 5595
+- **Releases**: 217 · **Merged PRs**: 5248 · **Open PRs**: 125 · **Closed issues**: 1481 · **Open issues**: 194 · **Commits**: 5596
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 46 | 68 | 14 | 36 | 58 |
-| last60d | 2026-10-19 | 0 | 106 | 96 | 29 | 66 | 120 |
-| 90d | 2026-09-19 | 0 | 171 | 108 | 40 | 70 | 213 |
-| last180d | 2026-06-21 | 5 | 445 | 121 | 77 | 103 | 494 |
-| 360d | 2025-12-23 | 6 | 667 | 122 | 166 | 132 | 671 |
-| last720d | 2024-12-28 | 51 | 1388 | 122 | 241 | 144 | 1375 |
+| 30d | 2026-11-19 | 0 | 46 | 69 | 14 | 39 | 59 |
+| last60d | 2026-10-20 | 0 | 104 | 99 | 29 | 70 | 121 |
+| 90d | 2026-09-20 | 0 | 171 | 111 | 40 | 74 | 214 |
+| last180d | 2026-06-22 | 5 | 446 | 124 | 77 | 107 | 495 |
+| 360d | 2025-12-24 | 6 | 668 | 125 | 166 | 136 | 672 |
+| last720d | 2024-12-29 | 51 | 1389 | 125 | 241 | 148 | 1376 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for pipecd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:42:35Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:31:11Z._
