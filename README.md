@@ -14,11 +14,11 @@ x install pipecd
 
 ## Code insight
 
-Total: **720,912** lines of code across **6859** files in the top 5 languages.
+Total: **721,013** lines of code across **6859** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 245,812 | 32,751 | 35,292 | 1086 |
+| Go | 245,913 | 32,757 | 35,312 | 1086 |
 | JavaScript | 150,890 | 24,540 | 17,308 | 1772 |
 | Json | 90,802 | 0 | 0 | 44 |
 | Yaml | 71,199 | 1,016 | 457 | 696 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,384 · **Forks**: 442 · **Open issues**: 1,701 · **Contributors**: 193
+- **Stars**: 1,384 · **Forks**: 446 · **Open issues**: 1,705 · **Contributors**: 194
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 5278 · **Open PRs**: 149 · **Closed issues**: 1494 · **Open issues**: 207 · **Commits**: 5628
+- **Releases**: 217 · **Merged PRs**: 5279 · **Open PRs**: 169 · **Closed issues**: 1495 · **Open issues**: 210 · **Commits**: 5629
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 66 | 92 | 16 | 52 | 68 |
-| last60d | 2026-10-30 | 0 | 104 | 123 | 31 | 83 | 112 |
-| 90d | 2026-09-30 | 0 | 173 | 136 | 45 | 90 | 193 |
-| last180d | 2026-07-02 | 3 | 455 | 149 | 86 | 121 | 490 |
-| 360d | 2026-01-03 | 6 | 689 | 149 | 177 | 149 | 695 |
-| last720d | 2025-01-08 | 51 | 1412 | 149 | 254 | 161 | 1404 |
+| 30d | 2026-11-30 | 0 | 66 | 112 | 16 | 55 | 69 |
+| last60d | 2026-10-31 | 0 | 105 | 143 | 32 | 86 | 113 |
+| 90d | 2026-10-01 | 0 | 166 | 156 | 46 | 93 | 194 |
+| last180d | 2026-07-03 | 3 | 455 | 169 | 87 | 124 | 491 |
+| 360d | 2026-01-04 | 6 | 689 | 169 | 178 | 152 | 696 |
+| last720d | 2025-01-09 | 51 | 1413 | 169 | 255 | 164 | 1403 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for pipecd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:26:42Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:52:35Z._
