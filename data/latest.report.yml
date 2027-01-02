@@ -2,15 +2,15 @@ about:
   description: "The One CD for All {applications, platforms, operations}"
   license: Apache-2.0
   homepage: https://pipecd.dev
-  head: 16b6c3d
+  head: 518e3c3
   archived: false
   latestVersion: "pkg/app/pipedv1/plugin/kubernetes_multicluster/v0.1.0"
   latestRelease: "pkg/app/pipedv1/plugin/kubernetes_multicluster/v0.1.0"
   latestPrerelease: "v0.55.1-rc1"
-  collectedAt: 2027-01-01T07:17:02Z
+  collectedAt: 2027-01-02T06:48:14Z
 timeline:
   created: 2020-06-12
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-09-09
   lastRelease: 2026-09-09
   lastPrerelease: 2025-11-07
@@ -20,8 +20,8 @@ popularity:
   fork: 448
   release: 217
   contributor: 194
-  pullRequest: 6196
-  issue: 1719
+  pullRequest: 6215
+  issue: 1731
 language:
   Go: 6230086
   TypeScript: 744351
@@ -35,63 +35,63 @@ language:
 totalBytes: 7055605
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 52
-    openPR: 135
+    mergedPR: 54
+    openPR: 147
     closedIssue: 14
-    openIssue: 69
-    commit: 70
+    openIssue: 80
+    commit: 74
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 94
-    openPR: 165
-    closedIssue: 27
-    openIssue: 98
-    commit: 114
+    mergedPR: 96
+    openPR: 175
+    closedIssue: 26
+    openIssue: 109
+    commit: 118
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 164
-    openPR: 179
-    closedIssue: 45
-    openIssue: 107
-    commit: 195
+    mergedPR: 166
+    openPR: 191
+    closedIssue: 44
+    openIssue: 119
+    commit: 199
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 3
-    mergedPR: 453
-    openPR: 193
+    mergedPR: 456
+    openPR: 205
     closedIssue: 85
-    openIssue: 138
-    commit: 492
+    openIssue: 150
+    commit: 496
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 6
-    mergedPR: 686
-    openPR: 193
+    mergedPR: 688
+    openPR: 205
     closedIssue: 177
-    openIssue: 166
-    commit: 697
-  last720d:
-    since: 2025-01-11
-    release: 51
-    mergedPR: 1414
-    openPR: 193
-    closedIssue: 254
     openIssue: 178
-    commit: 1404
+    commit: 701
+  last720d:
+    since: 2025-01-12
+    release: 51
+    mergedPR: 1418
+    openPR: 205
+    closedIssue: 254
+    openIssue: 190
+    commit: 1408
 total:
   release: 217
-  mergedPR: 5280
-  openPR: 193
+  mergedPR: 5284
+  openPR: 205
   closedIssue: 1495
-  openIssue: 224
-  commit: 5630
+  openIssue: 236
+  commit: 5634
 ---
 path: /home/runner/.x-repo/github.com/pipe-cd/pipecd
-collectedAt: 2027-01-01T07:17:13Z
+collectedAt: 2027-01-02T06:48:27Z
 loc:
   Go:
     code: 245913
